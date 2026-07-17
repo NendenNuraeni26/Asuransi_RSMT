@@ -1,8 +1,8 @@
 <?php
-$host = "192.168.10.13";
-$user = "teknis";   // ganti kalau pakai user lain
-$pass = "rsmtuban";       // ganti kalau ada password
-$db   = "asuransirs"; // ganti sesuai nama database kamu
+$host = "192.168.x x";
+$user = "aku";   // ganti kalau pakai user lain
+$pass = "yasudah";       // ganti kalau ada password
+$db   = "dbmu"; // ganti sesuai nama database kamu
 
 $conn = mysqli_connect($host, $user, $pass, $db);
 
